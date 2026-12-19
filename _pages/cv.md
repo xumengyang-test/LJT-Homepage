@@ -11,15 +11,15 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Computer Science (2024–Present), Hong Kong University of Science and Technology (HKUST NLP Group); advised by Professor Junxian He
+* Ph.D. in Computer Science (2024–Present), Hong Kong University of Science and Technology (HKUST NLP Group); advised by Professor Junxian He; previously advised during undergraduate studies at Shanghai Jiao Tong University
 * B.Eng. (2020–2024), Shanghai Jiao Tong University (SJTU); graduated in June 2024
 * Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
 Work experience
 ======
 * Research Intern, MINIMAX — February 2025 – Present
-* Research Intern, Tencent WXG — June 2024 – September 2024
-* Research Intern, Shanghai AI Lab — June 2023 – December 2023
+* Research Intern, Tencent WXG — June 2024 – September 2024; Advisor: Zifei Shan
+* Research Intern, Shanghai AI Lab — June 2023 – December 2023; Advisor: Prof. Yu Cheng
 
 Skills
 ======
